@@ -12,7 +12,9 @@ I bring that interest together with a systems and backend foundation: C/C++, Lin
 
 ## AI engineering
 
-**[ai-engineering-lab](https://github.com/dbislimi/ai-engineering-lab)** — A progressive lab for building AI applications. I'm working on a streaming chatbot with modular memory strategies, with tool calling, MCP integration, and RAG planned next.
+**[RAG Hybrid Search](https://github.com/dbislimi/rag-hybride-search)** — Question answering over the Python 3.12 documentation, running locally. BM25 and dense retrieval, cross-encoder reranking, a LangChain generation chain that quotes its sources, a check on every quote, and a FastAPI endpoint. In my retrieval benchmark, reranking raised NDCG@10 from 72.3 to 77.9.
+
+**[ai-engineering-lab](https://github.com/dbislimi/ai-engineering-lab)** — A progressive lab for building AI applications. I'm working on a streaming chatbot with modular memory strategies, with tool calling and MCP integration planned next.
 
 **[Incident Sheriff](https://github.com/dbislimi/incident-sheriff)** — A prototype that correlates incident tickets with logs and uses a local language model to produce structured triage. It also generates candidate C++ regression tests for human review.
 
@@ -40,7 +42,7 @@ These projects were my way into AI and helped me learn what happens behind the m
 
 ## Tech
 
-Python · C · C++ · TypeScript · Linux · Docker · Git · Fastify · Terraform · Ansible · GCP · PyTorch · NumPy
+Python · C · C++ · TypeScript · LangChain · Ollama · Sentence Transformers · FastAPI · Fastify · PyTorch · NumPy · Linux · Docker · Git · Terraform · Ansible · GCP
 
 ---
 
